@@ -106,7 +106,7 @@ saveBtn?.addEventListener("click", async () => {
   };
 
   try {
-    const response = await fetch("https://script.google.com/macros/s/AKfycby-bPqD9KsRryZ2cv_mlTAh7v5qhmdrBJWq8w8Yfg5bqTGtaKeDeLt_oLnWkQ9a2pCF7A/exec", {
+    const response = await fetch("https://script.google.com/macros/s/AKfycby-bPqD9KsRryZ2cv_mlTAh7v5qhmdrBJWq8w8Yfg5bqTGtaKeDeLt_oLnWkQ9a2pCF7A/exec", { 
       method: "POST",
       body: JSON.stringify(data),
       headers: { "Content-Type": "application/json" },
