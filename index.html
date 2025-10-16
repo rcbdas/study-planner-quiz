@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner - Daily Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📘 Study Planner</h1>
+
+    <div class="form">
+      <label for="subject">Select Subject:</label>
+      <select id="subject">
+        <option value="">--Choose Subject--</option>
+        <option value="Java">Java</option>
+        <option value="SQL">SQL</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+      </select>
+      <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <div id="quizSection" class="hidden">
+      <h2 id="quizTitle"></h2>
+      <div id="questions"></div>
+      <button id="submitBtn">Submit Answers</button>
+    </div>
+
+    <div id="resultSection" class="hidden">
+      <h2>Result</h2>
+      <p id="scoreDisplay"></p>
+      <button id="saveBtn">Save Result</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
